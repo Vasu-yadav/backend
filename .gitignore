@@ -1,0 +1,16 @@
+#-*- mode: git-ignore -*-
+
+# Python
+*.py[cod]
+*.pyo
+*.pyd
+__pycache__/
+.Python
+env/
+venv/
+
+# Logs
+logs/
+
+# Other
+.DS_Store
